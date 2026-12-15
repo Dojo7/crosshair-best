@@ -2,6 +2,8 @@
 
 A crosshair overlay for Windows with everything around it: a sensitivity finder and an aim trainer, in one app. Free.
 
+![Crosshair editor](docs/crosshair.png)
+
 ## Install (no command line)
 
 1. Open the [latest release](../../releases/latest).
@@ -15,10 +17,23 @@ No terminal, no admin rights. To remove it: Windows Settings, **Installed apps**
 
 ## What is inside
 
-- **Crosshair**: an editor with a live preview, a catalogue of ready-made crosshairs and a pixel designer for your own.
-- **Sensi**: a sensitivity finder that converts your sensitivity between 17 games.
-- **Aim Trainer**: exercises to warm up and train, with scores.
-- English and French.
+### Crosshair
+
+20 shapes, a live preview with targets, a catalogue of ready-made crosshairs, and a pixel designer for your own. Colour and motion effects, a crosshair that reacts when you fire or aim, automatic profiles per game, and an image crosshair if you prefer your own picture.
+
+### Sensi
+
+Type your DPI and your sensitivity in one game: you get your cm/360 and the matching sensitivity in 16 other games, plus how many turns fit on your mousepad.
+
+![Sensitivity finder](docs/sensi.png)
+
+### Aim Trainer
+
+120 exercises in 11 families (flick, tracking, reflex, precision, classics, switching, speed, perception, rhythm, hybrid, sandbox) and 5 ready-made routines.
+
+![Aim trainer](docs/aim-trainer.png)
+
+The app is in English and French, with a day and a night theme.
 
 ## Good to know
 
@@ -31,5 +46,3 @@ No terminal, no admin rights. To remove it: Windows Settings, **Installed apps**
 
 This repository only hosts the installer of version 3.2.0. The source code is not published here.
 Free to download and use. No licence for redistribution or modification has been chosen yet.
-
-Looking for something tiny? [Dojo Crosshair](https://github.com/Dojo7/dojo-crosshair) is a 62 KB crosshair overlay with no dependencies.
